@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Health Watch | Health Imprints</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f6f0;color:#123c39;margin:0;font:16px/1.5 system-ui}header{background:#093d39;color:white;padding:40px 6% 34px}main,header div{max-width:980px;margin:auto}main{padding:24px 0;width:88%}strong{letter-spacing:.2em;font-size:12px;color:#a2e7c5}h1{font:normal clamp(34px,6vw,64px)/1.05 Georgia;margin:18px 0}p{margin:8px 0}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:8px}nav a{background:white;padding:12px;border-top:3px solid #208267;font-weight:650}small{display:block;font-weight:400}.warn{color:#854412;border-color:#c67928}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}section{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;align-items:center}input,select{border:1px solid #9ab5a9;border-radius:6px;padding:10px;font:inherit;background:white;color:inherit;max-width:100%}input[type=search]{flex:auto}article{border-top:1px solid #c7d7ce;padding:20px 0;font-size:14px}h2{font:normal 23px/1.28 Georgia;margin:6px 0}em,b{color:#086b55}summary{cursor:pointer;font-weight:600}details{margin:18px 0}#count{margin:20px 0;font-size:14px}
+</style>
+<header><div><strong>HEALTH IMPRINTS</strong><h1>Global Health Watch</h1>Source review · @time</div></header>
+<main><nav>@status</nav>
+<p>Each source shows its latest date in the retrieved listing. “Older” means over 30 days. Select a source above to check it directly.</p>
+<details><summary>Before sharing an update</summary><p>Open the original report. Verify the publication date and event date separately, the location, who is affected and whether cases are suspected or confirmed. Compare with previous reports and record what changed. Cite dated official guidance and flag uncertainty.</p><p>This snapshot covers selected listings only. A new link or edited headline needs review. Neither establishes a new outbreak. Cached items come from a previous check.</p></details>
+<section><input type="search" id="q" placeholder="Search headlines, e.g. Nigeria" aria-label="Search headlines"><select id="source" aria-label="Filter by agency"><option value="">All sources</option></select><label><input type="checkbox" id="diff"> New or updated</label></section>
+<p id="count" aria-live="polite"></p>@cards</main>
+<script>
+const get=id=>document.getElementById(id),src=get('source'),q=get('q'),diff=get('diff'),rows=[...document.querySelectorAll('article')];
+for(const name of [...new Set(rows.map(r=>r.dataset.source))].sort())src.add(new Option(name,name));
+function filter(){let n=0;for(const row of rows){
+row.hidden=(src.value&&src.value!==row.dataset.source)||!row.querySelector('h2').textContent.toLowerCase().includes(q.value.trim().toLowerCase())||(diff.checked&&!row.dataset.change.endsWith('listing'));if(!row.hidden)n++}
+get('count').textContent=n? n+' of '+rows.length+' listings · newest first':'No matching listings. Check the filters and source status above.'}
+document.addEventListener('input',filter);filter()
+</script></html>
