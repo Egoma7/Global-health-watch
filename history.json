@@ -203,6 +203,12 @@
   "UNICEF": {
     "rows": [
       {
+        "date": "2026-12-30",
+        "source": "UNICEF",
+        "title": "FACT SHEET: UNICEF Executive Board Elections",
+        "url": "https://www.unicef.org/press-releases/fact-sheet-unicef-executive-board-elections"
+      },
+      {
         "date": "2026-12-28",
         "source": "UNICEF",
         "title": "Children face growing humanitarian needs as floods hit Ecuador",
@@ -231,12 +237,6 @@
         "source": "UNICEF",
         "title": "‘Violence is taking childhood away from children across Latin America and the Caribbean’",
         "url": "https://www.unicef.org/press-releases/violence-taking-childhood-away-children-across-latin-america-and-caribbean"
-      },
-      {
-        "date": "2026-12-14",
-        "source": "UNICEF",
-        "title": "Child homicides in Latin America and the Caribbean are over three times the global average– UNICEF",
-        "url": "https://www.unicef.org/press-releases/child-homicides-latin-america-and-caribbean-are-over-three-times-global-average"
       }
     ],
     "seen": {
@@ -244,6 +244,7 @@
       "https://www.unicef.org/press-releases/child-homicides-latin-america-and-caribbean-are-over-three-times-global-average": "Child homicides in Latin America and the Caribbean are over three times the global average– UNICEF",
       "https://www.unicef.org/press-releases/childhood-ukraine-forced-underground-fifth-christmas-full-scale-war-approaches": "Childhood in Ukraine forced underground as fifth Christmas of full-scale war approaches – UNICEF",
       "https://www.unicef.org/press-releases/children-face-growing-humanitarian-needs-floods-hit-ecuador": "Children face growing humanitarian needs as floods hit Ecuador",
+      "https://www.unicef.org/press-releases/fact-sheet-unicef-executive-board-elections": "FACT SHEET: UNICEF Executive Board Elections",
       "https://www.unicef.org/press-releases/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
       "https://www.unicef.org/press-releases/violence-taking-childhood-away-children-across-latin-america-and-caribbean": "‘Violence is taking childhood away from children across Latin America and the Caribbean’"
     }
