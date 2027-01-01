@@ -203,6 +203,12 @@
   "UNICEF": {
     "rows": [
       {
+        "date": "2026-12-31",
+        "source": "UNICEF",
+        "title": "UNICEF Statement on Executive Board Membership",
+        "url": "https://www.unicef.org/press-releases/unicef-statement-executive-board-membership"
+      },
+      {
         "date": "2026-12-30",
         "source": "UNICEF",
         "title": "FACT SHEET: UNICEF Executive Board Elections",
@@ -231,12 +237,6 @@
         "source": "UNICEF",
         "title": "Afghanistan's girls face impossible odds. The world is adding to them",
         "url": "https://www.unicef.org/press-releases/afghanistans-girls-face-impossible-odds-world-adding-them"
-      },
-      {
-        "date": "2026-12-15",
-        "source": "UNICEF",
-        "title": "‘Violence is taking childhood away from children across Latin America and the Caribbean’",
-        "url": "https://www.unicef.org/press-releases/violence-taking-childhood-away-children-across-latin-america-and-caribbean"
       }
     ],
     "seen": {
@@ -246,6 +246,7 @@
       "https://www.unicef.org/press-releases/children-face-growing-humanitarian-needs-floods-hit-ecuador": "Children face growing humanitarian needs as floods hit Ecuador",
       "https://www.unicef.org/press-releases/fact-sheet-unicef-executive-board-elections": "FACT SHEET: UNICEF Executive Board Elections",
       "https://www.unicef.org/press-releases/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+      "https://www.unicef.org/press-releases/unicef-statement-executive-board-membership": "UNICEF Statement on Executive Board Membership",
       "https://www.unicef.org/press-releases/violence-taking-childhood-away-children-across-latin-america-and-caribbean": "‘Violence is taking childhood away from children across Latin America and the Caribbean’"
     }
   },
